@@ -26,7 +26,7 @@ export default function QuestionView({ q, order, answer, onChange, answered = fa
     return () => window.removeEventListener('keydown', onKey);
   });
 
-  const help = q.type === 'multi' ? `Elige ${need} respuestas (llevas ${answer.length} de ${need})` : HELP[q.type];
+  const help = q.type === 'multi' ? `Selecciona ${need === 2 ? 'DOS' : need} (llevas ${answer.length})` : HELP[q.type];
 
   return (
     <div className="ex">
