@@ -2,6 +2,7 @@ import { useProgress, questionStats } from '../hooks/useProgress.jsx';
 import { QUESTIONS, TOOL_QUESTIONS, TOPICS } from '../content/index.js';
 import { EXAMS } from '../utils/exam.js';
 import { navigate } from '../router.js';
+import BackupSection from '../components/BackupSection.jsx';
 import { ArrowRight } from '../components/Icons.jsx';
 
 const cardCount = TOPICS.reduce((n, t) => n + t.cards.length, 0);
@@ -92,6 +93,8 @@ export default function Home() {
             </button>
           )}
         </div>
+
+        <BackupSection />
 
         <div className="side-card">
           <h3>Cómo es el examen oficial</h3>

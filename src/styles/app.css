@@ -3,6 +3,8 @@
 .quick { display: flex; flex-wrap: wrap; gap: 0.7rem; margin-top: 1.2rem; }
 .facts { margin: 0; font-size: 0.93rem; }
 .review-hero { padding: 1.1rem 1.4rem; }
+.backup-actions { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+.backup-actions + p { margin: 0.7rem 0 0; }
 
 /* Preguntas */
 .q-text { font-size: 1.3rem; line-height: 1.4; margin: 0; }

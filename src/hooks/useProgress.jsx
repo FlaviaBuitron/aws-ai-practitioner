@@ -19,11 +19,12 @@ export function ProgressProvider({ children }) {
       })),
     []
   );
+  const importProgress = useCallback((imported) => setProgress(imported), []);
   const reset = useCallback(() => setProgress(emptyProgress()), []);
 
   const failedIds = useMemo(() => Object.keys(progress.answers).filter((id) => progress.answers[id] === false && BY_ID[id]), [progress.answers]);
 
-  const value = { progress, failedIds, recordAnswer, setExam, finishExam, reset };
+  const value = { progress, failedIds, recordAnswer, setExam, finishExam, importProgress, reset };
   return <ProgressContext.Provider value={value}>{children}</ProgressContext.Provider>;
 }
 
