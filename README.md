@@ -6,6 +6,7 @@ Web personal para preparar el examen AWS Certified AI Practitioner (AIF-C01). No
 - **Simulacro:** 20 o 65 preguntas de todos los temas, con tiempo y nota.
 - **Tarjetas:** toca para girar, desliza a la derecha para pasar.
 - **Pasar a otro dispositivo:** exporta el progreso a un archivo desde Inicio e impórtalo en el otro. Sustituye al que hubiera allí.
+- **Sin conexión:** tras abrirla una vez con internet, la web queda guardada en el dispositivo. Inicio lo indica con «Lista para usar sin conexión».
 
 ```bash
 npm install
