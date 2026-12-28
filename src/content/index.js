@@ -1,4 +1,5 @@
 import { herramientas } from './herramientas.js';
+import { casos } from './casos.js';
 import { conceptos } from './conceptos.js';
 
 export const DOMAINS = {
@@ -22,7 +23,7 @@ const build = (topic) => ({
 });
 
 export const GROUPS = [
-  { id: 'herramientas', title: '¿Qué herramienta uso?', topics: herramientas.map(build) },
+  { id: 'herramientas', title: '¿Qué herramienta uso?', topics: [...casos, ...herramientas].map(build) },
   { id: 'conceptos', title: 'Conceptos', topics: conceptos.map(build) },
 ];
 export const TOPICS = GROUPS.flatMap((g) => g.topics);
